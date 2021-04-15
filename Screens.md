@@ -5,7 +5,9 @@ https://wireframepro.mockflow.com/view/Ma71fb54ecd88842abc00ebcd1409923216102571
 This platform allows us to create our screens as well as hold our designs for the branding wiki.
 
 Initial high-level design scratches, following an "arcade cabinet" theme for the UI:
+
 <img src="https://github.com/KenEucker/biketag-vue/blob/3deb35e575c53b451acd0a634663ba8707c251cd/images/biketag-vue-app_wireframes.jpg" width=300>
+
 <img src="https://github.com/KenEucker/biketag-vue/blob/3deb35e575c53b451acd0a634663ba8707c251cd/images/biketag-vue-app_wireframes2.jpg" width=300>
 
 
