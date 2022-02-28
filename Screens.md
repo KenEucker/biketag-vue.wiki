@@ -1,4 +1,4 @@
-# PHASE 0
+# Phase 0
 For this project, I originally used mockflow to create wireframes and screens. 
 https://wireframepro.mockflow.com/view/Ma71fb54ecd88842abc00ebcd140992321610257137559#/page/24ed53e9a19d4f518c1a1a6e325c2cad
 ![Screen Shot 2022-02-27 at 9 53 28 AM](https://user-images.githubusercontent.com/1720267/155893754-3df3f491-08cc-449e-8866-3aa388b627f3.png)
