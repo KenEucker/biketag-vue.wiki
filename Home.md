@@ -6,8 +6,8 @@ In the [Branding section](https://github.com/KenEucker/biketag-vue/wiki/Branding
 
 In the [Configuration section](https://github.com/KenEucker/biketag-vue/wiki/Configuration) you will find all of the environment variables that this project uses and what each of those settings does.
 
-In the [Screens section](https://github.com/KenEucker/biketag-vue/wiki/Screens) you will find the evolution of the BikeTag App design that lead to it's current state today.
-
 In the [Developers section](https://github.com/KenEucker/biketag-vue/wiki/Developers) you will find the information for how developers can be involved in this project.
+
+In the [Screens section](https://github.com/KenEucker/biketag-vue/wiki/Screens) you will find the evolution of the BikeTag App design that lead to it's current state today.
 
 Cheers!
