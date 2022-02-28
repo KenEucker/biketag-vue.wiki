@@ -8,4 +8,6 @@ In the [Configuration section](https://github.com/KenEucker/biketag-vue/wiki/Con
 
 In the [Screens section](https://github.com/KenEucker/biketag-vue/wiki/Screens) you will find the evolution of the BikeTag App design that lead to it's current state today.
 
+In the [Developers section](https://github.com/KenEucker/biketag-vue/wiki/Developers) you will find the information for how developers can be involved in this project.
+
 Cheers!
