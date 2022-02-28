@@ -1,10 +1,10 @@
 Other BikeTag Project links:
 
-[BikeTag.Bike](https://biketag.bike) - all about the BikeTag Project
+[BikeTag.bike](https://biketag.bike) - all about the BikeTag Project
 
-[BikeTag.Org](https://biketag.org) - the main BikeTag website for the BikeTag Game
+[BikeTag.org](https://biketag.org) - the main BikeTag website for the BikeTag Game
 
-[BikeTag.Io](https://biketag.io) - the developer and testing website for upcoming BikeTag Game releases on BikeTag.Org
+[BikeTag.io](https://biketag.io) - the developer and testing website for upcoming BikeTag Game releases on BikeTag.Org
 
 [BikeTag-Website GitHub](https://github.com/keneucker/biketag-website) - v1.x of the BikeTag Platform IE: "BikeTag Game website"
 
