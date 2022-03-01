@@ -1,1 +1,3 @@
-[BikeTag.bike](https://biketag.bike) | [BikeTag.org](https://biketag.org) | [BikeTag.io](https://biketag.io) | [BikeTag-App GitHub](https://github.com/keneucker/biketag-website) | [BikeTag-Vue GitHub](https://github.com/keneucker/biketag-vue) | [BikeTag-Games GitHub](https://github.com/keneucker/biketag-website) | [BikeTagOrg GitHub](https://github.com/biketagorg)
+[Code Of Conduct](https://github.com/KenEucker/biketag-vue/wiki/Code-Of-Conduct)
+ | 
+[Terms Of Service](https://github.com/KenEucker/biketag-vue/wiki/Terms-Of-Service)
