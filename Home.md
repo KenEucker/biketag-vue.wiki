@@ -10,6 +10,8 @@ In the [Configuration section](https://github.com/KenEucker/biketag-vue/wiki/Con
 
 In the [Developers section](https://github.com/KenEucker/biketag-vue/wiki/Developers) you will find the information for how developers can be involved in this project.
 
+In the [Privacy Policy section](https://github.com/KenEucker/biketag-vue/wiki/Privacy-Policy) you will find the BikeTag Project's Privacy Policy for this official BikeTag App and all BikeTag Project websites and web services.
+
 In the [Screens section](https://github.com/KenEucker/biketag-vue/wiki/Screens) you will find the evolution of the BikeTag App design that lead to its current state today.
 
 In the [Terms Of Service section](https://github.com/KenEucker/biketag-vue/wiki/Terms-Of-Service) you will find the BikeTag Project's Terms of Service for this official BikeTag App and all BikeTag Project websites and web services.
