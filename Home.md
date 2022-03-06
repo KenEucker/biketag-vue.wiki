@@ -16,7 +16,7 @@ The...
 
 ## [Code Of Conduct section](https://github.com/KenEucker/biketag-vue/wiki/Code-Of-Conduct) 
 
-contains the BikeTag our CoC document that outlines how the BikeTag Project members are expected to engage with the community and how community members are expected to engage in turn.
+contains the BikeTag CoC document that outlines how the BikeTag Project members are expected to engage with the community and how community members are expected to engage in turn.
 
 The...
 
@@ -28,13 +28,13 @@ The...
 
 ## [Contributing section](https://github.com/KenEucker/biketag-vue/wiki/Contributing) 
 
-contains the environment variables that this project uses and what each of those settings does.
+contains guidelines for how you might be able to contribute to this entirely free and open-source project!.
 
 The...
 
 ## [Developers section](https://github.com/KenEucker/biketag-vue/wiki/Developers) 
 
-contains the information for how developers can be involved in this project.
+contains the information for how developers can be involved in this project (in greater technical detail).
 
 The...
 
@@ -46,7 +46,7 @@ The...
 
 ## [Screens section](https://github.com/KenEucker/biketag-vue/wiki/Screens) 
 
-contains the evolution of the BikeTag App design that lead to its current state today.
+contains the evolution of the BikeTag Project's App design that lead to its current state today.
 
 The...
 
