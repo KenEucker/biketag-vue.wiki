@@ -8,6 +8,8 @@ In the [Code Of Conduct section](https://github.com/KenEucker/biketag-vue/wiki/C
 
 In the [Configuration section](https://github.com/KenEucker/biketag-vue/wiki/Configuration) you will find all of the environment variables that this project uses and what each of those settings does.
 
+In the [Contributing section](https://github.com/KenEucker/biketag-vue/wiki/Contributing) you will find all of the environment variables that this project uses and what each of those settings does.
+
 In the [Developers section](https://github.com/KenEucker/biketag-vue/wiki/Developers) you will find the information for how developers can be involved in this project.
 
 In the [Privacy Policy section](https://github.com/KenEucker/biketag-vue/wiki/Privacy-Policy) you will find the BikeTag Project's Privacy Policy for this official BikeTag App and all BikeTag Project websites and web services.
