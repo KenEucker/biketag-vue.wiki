@@ -9,12 +9,6 @@ The following are environment variables which can be set to configure this appli
 | IMGUR_CLIENT_SECRET           | the Imgur Client Secret to use when setting up the BikeTag API Client                     |
 | IMGUR_REFRESH_TOKEN           | the Imgur Client Refresh Token to use when setting up the BikeTag API Client              |
 | IMGUR_ADMIN_REFRESH_TOKEN     | the Imgur Client Refresh Tokeb to use when setting up the BikeTag API Client for admin    |
-| REDDIT_CLIENT_ID              | the Reddit Client ID to use when setting up the BikeTag API Client                        |
-| REDDIT_CLIENT_SECRET          | the Reddit Client Secret to use when setting up the BikeTag API Client                    |
-| REDDIT_ADMIN_CLIENT_ID        | the Reddit Client ID to use when setting up the BikeTag API Client for admin              |
-| REDDIT_ADMIN_CLIENT_SECRET    | the Reddit Client Secret to use when setting up the BikeTag API Client  for admin         |
-| REDDIT_ADMIN_USERNAME         | the Reddit Username to use when setting up the BikeTag API Client for admin               |
-| REDDIT_ADMIN_PASSWORD         | the Reddit Password to use when setting up the BikeTag API Client for admin               |
 | SANITY_PROJECT_ID             | the Sanity Project ID to use when setting up the BikeTag API Client                       |
 | SANITY_DATASET                | the Sanity Dataset to use when setting up the BikeTag API Client                          |
 | SANITY_ADMIN_PROJECT_ID       | the Sanity Project ID to use when setting up the BikeTag API Client for admin             |
