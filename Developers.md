@@ -22,13 +22,18 @@ API: https://api.biketag.io
 
 **Development**
 branch: `develop`
-site: https://biketag.net
-API: https://api.biketag.net
+site: https://biketag.dev
+API: https://api.biketag.dev
 
 **Local**
 branch: [`feature/your-feature-branch`]
 site: http://locahost:8080
 API: http://localhost:7200
+
+**Admin**
+branch: `develop`
+site: https://biketag.net
+API: https://api.biketag.net
 
 This will accommodate a CI integration with both GitHub actions as well as Netlify integrated deploys. Contributors will follow the development path of the prescribed GitFlow:
 
