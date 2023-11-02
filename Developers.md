@@ -31,7 +31,7 @@ site: http://locahost:8080
 API: http://localhost:7200
 
 **Admin**
-branch: `develop`
+code: https://github.com/keneucker/biketag-app
 site: https://biketag.net
 API: https://api.biketag.net
 
