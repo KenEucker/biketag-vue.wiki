@@ -32,3 +32,12 @@ This PR should include the following updates:
 # Phase 3
 Finally, for the launch of the new BikeTag App (2.0), we have these designs from our designer for both the landing page and the app. Many thanks to Jerome Lacote for working with us on the UX!
 
+Style Guide
+![BikeTagStyleGuide](https://github.com/KenEucker/biketag-vue/assets/1720267/0b5ecd35-1bfd-45f8-ac47-fd0bb52f4830)
+
+Website designs
+![Bike Tag - HOME v1](https://github.com/KenEucker/biketag-vue/assets/1720267/2aa73f3c-6cb0-4ebf-bd07-df0fdc1a8f2a)
+![Bike Tag -LANDING](https://github.com/KenEucker/biketag-vue/assets/1720267/a65e7e01-5578-4c52-a484-d71bfa47855d)
+
+
+
