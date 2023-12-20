@@ -4,7 +4,7 @@ The BikeTag Project aims to be the register of BikeTag Games all over the world,
 
 # Open-Source
 
-BikeTag is a Free and Open-Source Project. To be able to provide Open-Source and free services to all BikeTag Players, the BikeTag Platform integrates with the following platforms: Imgur, Reddit, Sanity, Twitter. These platforms offer the ability to share images and text, which players create through the use of BikeTag Project websites and applications, freely and publicly with all users of the internet. Core to the BikeTag Project’s mission to provide the ability to play the game of BikeTag without needing to log into anything, we achieve this technological feat through the use of publicly available Application Programming Interfaces developed by these platforms using accounts created by the BikeTag Project. We have chosen these platforms for their stated protection of copyrighted material as well as their extension of rights to be able to share such material publicly.
+BikeTag is a Free and Open-Source Project. To be able to provide Open-Source and free services to all BikeTag Players, the BikeTag Platform integrates with the following platforms: Imgur, Sanity. These platforms offer the ability to share images and text, which players create through the use of BikeTag Project websites and applications, freely and publicly with all users of the internet. Core to the BikeTag Project’s mission to provide the ability to play the game of BikeTag without needing to log into anything, we achieve this technological feat through the use of publicly available Application Programming Interfaces developed by these platforms using accounts created by the BikeTag Project. We have chosen these platforms for their stated protection of copyrighted material as well as their extension of rights to be able to share such material publicly.
 
 # Use
 
@@ -26,11 +26,10 @@ Players of BikeTag Games using BikeTag Project websites and applications are agr
 
 _Imgur Terms Of Service – Stuff To Do_
 
-## 2. When providing text content to be applied to a BikeTag Post, all previous excerpts referenced from #1, as well as these from (Reddit), are especially relevant:
+## 2. When providing text content to be applied to a BikeTag Post, all previous excerpts referenced from #1, are especially relevant:
 
 > The Services may contain information, text, links, graphics, photos, videos, or other materials (“Content”), including Content created or submitted to the Services by you or through your Account (“Your Content”). We take no responsibility for and we do not expressly or implicitly endorse, support, or guarantee the completeness, truthfulness, accuracy, or reliability of any of Your Content.
 
-_Reddit Terms Of Service – Your Content_
 
 ## 3. When submitting a BikeTag Post to any BikeTag Project website or application, to be shared publicly with the Open Internet, all previous excerpts referenced from #1 and #2, as well as these from (Sanity), are especially relevant:
 
@@ -42,19 +41,17 @@ _Reddit Terms Of Service – Your Content_
 
 _Sanity IO Terms Of Service – Content_
 
-## 4. When submitting a BikeTag Post Anonymously to any BikeTag Project website or application, all previous excerpts referenced from #1 and #2 and #3, as well as these from (Twitter), are especially relevant:
+## 4. When submitting a BikeTag Post Anonymously to any BikeTag Project website or application, all previous excerpts referenced from #1 and #2 and #3, are especially relevant:
 
 > Any use or reliance on any Content or materials posted via the Services or obtained by you through the Services is at your own risk. We do not endorse, support, represent or guarantee the completeness, truthfulness, accuracy, or reliability of any Content or communications posted via the Services or endorse any opinions expressed via the Services. You understand that by using the Services, you may be exposed to Content that might be offensive, harmful, inaccurate or otherwise inappropriate, or in some cases, postings that have been mislabeled or are otherwise deceptive.
 
-_Twitter Terms Of Service_
 
-## 5. For any BikeTag Player who uses third-party accounts to “log in”, or any player who submits content Anonymously, to any BikeTag Project website or application, all previous excerpts referenced from #1 and #2 and #3 and #4, as well as these from (Reddit), are especially relevant:
+## 5. For any BikeTag Player who uses third-party accounts to “log in”, or any player who submits content Anonymously, to any BikeTag Project website or application, all previous excerpts referenced from #1 and #2 and #3 and #4, are especially relevant:
 
 > When Your Content is created with or submitted to the Services, you grant us a worldwide, royalty-free, perpetual, irrevocable, non-exclusive, transferable, and sublicensable license to use, copy, modify, adapt, prepare derivative works of, distribute, store, perform, and display Your Content and any name, username, voice, or likeness provided in connection with Your Content in all media formats and channels now known or later developed anywhere in the world.
 > …
 > Although we have no obligation to screen, edit, or monitor Your Content, we may, in our sole discretion, delete or remove Your Content at any time and for any reason, including for violating these Terms, violating our Content Policy, or if you otherwise create or are likely to create liability for us.
 
-_Reddit User Agreement_
 
 # Glossary Of Terms
 
@@ -99,11 +96,5 @@ _Reddit User Agreement_
 **Imgur Terms Of Service – Stuff To Do:**
 https://imgur.com/tos
 
-**Reddit User Agreement:**
-https://www.redditinc.com/policies/user-agreement
-
 **Sanity IO Terms Of Service – Content:**
 https://www.sanity.io/legal/tos
-
-**Twitter Terms Of Service**
-https://twitter.com/en/tos
