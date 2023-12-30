@@ -44,7 +44,7 @@ contains the BikeTag Project's Privacy Policy for this official BikeTag App and 
 
 The...
 
-## [Screens section](https://github.com/KenEucker/biketag-vue/wiki/Screens) 
+## [Designs section](https://github.com/KenEucker/biketag-vue/wiki/Designs) 
 
 contains the evolution of the BikeTag Project's App design that lead to its current state today.
 
