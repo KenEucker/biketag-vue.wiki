@@ -86,5 +86,9 @@ win-100-rounds
 win-500-rounds
 ![win-1000-rounds](https://github.com/KenEucker/biketag-vue/assets/1720267/a1b67303-aac5-4efc-9e41-ef81055566d1)
 win-1000-rounds
+![last-tag-2023](https://github.com/KenEucker/biketag-vue/assets/1720267/0a6381b1-b0e6-4ee0-8760-33580c3e7712)
+last-tag-2023
+![first-tag-2024](https://github.com/KenEucker/biketag-vue/assets/1720267/54663d77-2c6b-437f-b5c6-cf8b8c108519)
+first-tag-2024
 
 
