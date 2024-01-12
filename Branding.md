@@ -1,5 +1,7 @@
 Download the BikeTag Font
+
 https://github.com/KenEucker/biketag-vue/blob/production/src/assets/fonts/BikeTag-Bold.ttf
+
 https://github.com/KenEucker/biketag-vue/blob/production/src/assets/fonts/BikeTag-Light.ttf
 
 BikeTag Brand Style Guide
